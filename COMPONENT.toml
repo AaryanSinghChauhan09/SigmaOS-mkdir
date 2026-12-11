@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mkdir"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "mkdir(1)-compatible directory operation"
+upstream = []
+
+[contract]
+provides = ["mkdir"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "mkdir integration tests green"
+next_milestone = "Maintained"
