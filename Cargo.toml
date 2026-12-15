@@ -18,6 +18,8 @@ name = "mkdir"
 path = "src/main.rs"
 
 [dependencies]
+libc = "0.2"
+rustix = { version = "1", features = ["fs", "process"] }
 
 [dev-dependencies]
 pretty_assertions = "1.4"
