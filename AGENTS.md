@@ -37,3 +37,7 @@ cargo fmt --check
   /sys/fs paths.
 - Differential contract: stdout/stderr/exit code + resulting tree
   modes byte-identical to GNU mkdir 9.4.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mkdir-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
