@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mkdir-maintenance
-description: Maintain SigmaOS-mkdir (system): mkdir(1)-compatible directory operation
+description: "Maintain SigmaOS-mkdir (system): mkdir(1)-compatible directory operation"
 ---
 
 # SigmaOS-mkdir Maintenance & Parity Skill
