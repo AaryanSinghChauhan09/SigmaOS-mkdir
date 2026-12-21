@@ -4,7 +4,7 @@ mkdir(1)-compatible directory operation
 
 ## Overview
 
-`SigmaOS-mkdir` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mkdir` — mkdir(1)-compatible directory operation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
