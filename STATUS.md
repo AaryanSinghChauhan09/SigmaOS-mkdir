@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mkdir
+- Provides:  `mkdir`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
