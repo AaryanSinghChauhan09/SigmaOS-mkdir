@@ -30,6 +30,22 @@
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
 
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+`sigmaos-mkdir` creates directories used by Debian-track ISO/rootfs flows:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-mkdir`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] mkdir behavior byte-identical to Debian `coreutils` mkdir on trixie (-p/-m/-v, exit codes).
+
+## Maintenance & R&D (Debian-like stability)
+
+- Track Debian `coreutils` stable releases and backport safe mkdir semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every mkdir flag vs. Debian reference behavior, with exit-code fidelity notes.
+- Regression watch: run mkdir tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible mkdir output for deterministic rootfs fixtures.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
